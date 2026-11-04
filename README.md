@@ -1,5 +1,7 @@
 # vite-plugin-minify
 
+[![npm version](https://img.shields.io/npm/v/vite-plugin-minify.svg)](https://www.npmjs.com/package/vite-plugin-minify) [![npm downloads](https://img.shields.io/npm/dm/vite-plugin-minify.svg)](https://www.npmjs.com/package/vite-plugin-minify)
+
 Minify html in production
 
 ## Usage
