@@ -10,6 +10,9 @@
     "format": "prettier --write .",
     "build": "npm run format && tsup"
   },
+  "engines": {
+    "node": ">= 22.13.0"
+  },
   "author": "zhuweiyou <i@zhuweiyou.com>",
   "license": "MIT",
   "keywords": [
