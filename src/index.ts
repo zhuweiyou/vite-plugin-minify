@@ -15,6 +15,7 @@ import { minify, MinifierOptions } from 'html-minifier'
  * 	minifyCSS: true,
  * 	minifyJS: true,
  * 	minifyURLs: true,
+ * 	minifyJSON: true,
  * 	...options, // user provided options
  * }
  *
@@ -36,6 +37,7 @@ export function ViteMinifyPlugin(options?: MinifierOptions): Plugin {
           minifyCSS: true,
           minifyJS: true,
           minifyURLs: true,
+          minifyJSON: true,
           ...options,
         })
       },
