@@ -1,8 +1,8 @@
 import { Plugin } from 'vite'
-import { minify, MinifierOptions } from 'html-minifier-next'
+import { minify, MinifierOptions } from 'html-minifier'
 
 /**
- * @param options [html-minifier-next options](https://github.com/j9t/html-minifier-next?tab=readme-ov-file#options-quick-reference)
+ * @param options [html-minifier options](https://github.com/j9t/html-minifier?tab=readme-ov-file#options-quick-reference)
  *
  * @default
  *
@@ -15,6 +15,7 @@ import { minify, MinifierOptions } from 'html-minifier-next'
  * 	minifyCSS: true,
  * 	minifyJS: true,
  * 	minifyURLs: true,
+ * 	minifyJSON: true,
  * 	...options, // user provided options
  * }
  *
@@ -36,6 +37,7 @@ export function ViteMinifyPlugin(options?: MinifierOptions): Plugin {
           minifyCSS: true,
           minifyJS: true,
           minifyURLs: true,
+          minifyJSON: true,
           ...options,
         })
       },
