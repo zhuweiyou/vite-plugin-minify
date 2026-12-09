@@ -8,7 +8,8 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "format": "prettier --write .",
-    "build": "npm run format && tsup"
+    "build": "npm run format && tsup",
+    "prepack": "npm run build"
   },
   "engines": {
     "node": ">= 22.13.0"
